@@ -1187,3 +1187,21 @@ a {
   audio { height: 44px; min-height: 44px; }
   .angle-pill, .merch-cat, .squad-role, .brand-sub, .hero-tagline, .lane-pill-kicker, .show-badge, .podcast-strip-label, .divider-badge { font-size: 0.6875rem; }
 }
+
+/* === Coming-soon strip on show cards, 2026-12-29 === */
+.next-up {
+  --nu: var(--cyan-bright);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 12px;
+  border-left: 2px solid var(--nu);
+  background: rgba(148, 163, 184, 0.07);
+  border-radius: 0 10px 10px 0;
+}
+.next-up-pink { --nu: #fbcfe8; }
+.next-up-gold { --nu: var(--faith-gold-bright); }
+.next-up-label { font-size: 0.6875rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); }
+.next-up a { font-size: 0.86rem; font-weight: 700; line-height: 1.35; color: var(--nu); }
+.next-up a:hover { color: #fff; text-decoration: underline; }
+@media (max-width: 768px) { .next-up a { display: flex; align-items: center; min-height: 44px; } }
