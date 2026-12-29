@@ -1205,3 +1205,9 @@ a {
 .next-up a { font-size: 0.86rem; font-weight: 700; line-height: 1.35; color: var(--nu); }
 .next-up a:hover { color: #fff; text-decoration: underline; }
 @media (max-width: 768px) { .next-up a { display: flex; align-items: center; min-height: 44px; } }
+
+/* === Audiobooks link under the lane buttons, 2026-12-29 === */
+.audiobooks-strip { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 4px 12px; width: 100%; max-width: 920px; min-height: 48px; margin-top: 14px; padding: 10px 18px; border-radius: var(--radius-md); border: 1px solid var(--cyan-border); background: rgba(56, 232, 255, 0.07); color: var(--text-soft); font-size: 0.92rem; }
+.audiobooks-strip strong { color: var(--cyan-bright); }
+.audiobooks-strip:hover { border-color: var(--cyan); background: rgba(56, 232, 255, 0.13); }
+@media (min-width: 761px) and (max-width: 960px) { .nav-links { gap: 0; } .nav-link { padding: 8px 9px; } }

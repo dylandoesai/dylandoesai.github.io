@@ -1,0 +1,53 @@
+/* Audiobook store page. Loads after ../styles.css and uses its colors. */
+[hidden] { display: none !important; }
+section[id], .ab-card { scroll-margin-top: 86px; }
+.ab-hero { padding: 56px 0 8px; background: radial-gradient(ellipse 60% 90% at 50% 0%, rgba(56, 232, 255, 0.12), transparent 70%); text-align: center; }
+.ab-hero h1 { margin: 0 auto 12px; max-width: 760px; font-size: clamp(1.85rem, 4.6vw, 3rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; text-wrap: balance; }
+.ab-hero p { margin: 0 auto 12px; max-width: 620px; color: var(--text-soft); }
+.ab-hero .ab-hero-voice { font-size: 0.9rem; }
+.ab-section { padding: 40px 0; }
+.ab-section h2 { margin: 0 0 20px; font-size: clamp(1.45rem, 2.8vw, 2rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; }
+#adults { background: linear-gradient(180deg, #05090f, #03060b); border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); }
+.ab-card, .ab-bundle { --ac: var(--cyan-bright); display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); gap: 36px; align-items: start; padding: 26px; border-radius: var(--radius-lg); background: linear-gradient(180deg, #0c121c, #06090f); border: 1px solid var(--hairline-strong); }
+.ab-card + .ab-card { margin-top: 26px; }
+.ab-gold { --ac: var(--faith-gold-bright); border-color: rgba(246, 196, 98, 0.3); }
+.ab-pink { --ac: #fbcfe8; border-color: rgba(244, 114, 182, 0.32); }
+.ab-cyan, .ab-bundle { border-color: rgba(56, 232, 255, 0.3); }
+.ab-cover img { width: 100%; border-radius: 14px; }
+.ab-body { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.ab-body h3, .ab-body h2 { margin: 0; font-size: clamp(1.35rem, 2.4vw, 1.8rem); font-weight: 800; line-height: 1.2; letter-spacing: -0.01em; }
+.ab-body p { margin: 0; color: var(--text-soft); font-size: 0.97rem; }
+.ab-body .ab-sub { color: var(--ac); font-weight: 600; }
+.ab-specs { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0; padding: 0; list-style: none; font-size: 0.88rem; font-weight: 700; }
+.ab-list { margin: 0; padding-left: 20px; color: var(--text-soft); font-size: 0.92rem; }
+.ab-list li::marker { color: var(--ac); }
+.ab-body .ab-fine { font-size: 0.84rem; color: #94a3b8; }
+.ab-player { padding: 14px; border-radius: 14px; background: rgba(148, 163, 184, 0.08); }
+.ab-player-label { display: block; margin-bottom: 8px; font-size: 0.86rem; font-weight: 700; color: var(--ac); }
+.ab-player audio { display: block; width: 100%; height: 44px; }
+.ab-body .ab-voice { font-size: 0.88rem; }
+.ab-voice strong, .ab-hero-voice strong { color: var(--text); }
+.ab-buy { display: flex; align-items: center; gap: 18px; margin-top: 4px; }
+.ab-price { font-size: 1.7rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.ab-buy .btn-hub, .ab-notify .btn-hub { flex: 1 1 auto; width: auto; min-height: 48px; text-align: center; line-height: 1.3; }
+.ab-stores { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 0.86rem; color: var(--text-muted); }
+.ab-stores a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid var(--hairline-strong); color: var(--text); font-weight: 700; }
+.ab-series { display: inline-flex; align-items: center; align-self: flex-start; min-height: 44px; font-size: 0.9rem; font-weight: 700; color: var(--ac); }
+.ab-series:hover { text-decoration: underline; }
+.ab-bundle { align-items: center; }
+.ab-bundle-covers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.ab-bundle-covers img { width: 100%; border-radius: 10px; }
+.ab-notify { max-width: 720px; text-align: center; }
+.ab-notify h2 { margin-bottom: 10px; }
+.ab-notify p { margin: 0 0 20px; color: var(--text-soft); }
+.ab-notify-btns { display: flex; gap: 12px; }
+.ab-btn-line, .ab-btn-line:hover { background: rgba(56, 232, 255, 0.08); color: var(--cyan-bright); border: 1px solid var(--cyan-border); box-shadow: none; }
+@media (max-width: 860px) {
+  .ab-card, .ab-bundle { grid-template-columns: 1fr; gap: 20px; padding: 18px; }
+  .ab-cover { max-width: 380px; width: 100%; margin: 0 auto; }
+}
+@media (max-width: 480px) {
+  .ab-hero { padding-top: 34px; }
+  .ab-section { padding: 28px 0; }
+  .ab-buy, .ab-notify-btns { flex-direction: column; align-items: stretch; gap: 10px; }
+}
