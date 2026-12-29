@@ -1211,3 +1211,7 @@ a {
 .audiobooks-strip strong { color: var(--cyan-bright); }
 .audiobooks-strip:hover { border-color: var(--cyan); background: rgba(56, 232, 255, 0.13); }
 @media (min-width: 761px) and (max-width: 960px) { .nav-links { gap: 0; } .nav-link { padding: 8px 9px; } }
+/* === Official studio merch link under the audiobooks link, 2026-12-29 === */
+.merch-strip { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 4px 12px; width: 100%; max-width: 920px; min-height: 52px; margin-top: 10px; padding: 10px 18px; border-radius: var(--radius-md); border: 1px solid var(--cyan); background: linear-gradient(90deg, rgba(56, 232, 255, 0.18), rgba(56, 232, 255, 0.07)); color: #fff; font-size: 0.95rem; font-weight: 600; }
+.merch-strip strong { color: var(--cyan-bright); letter-spacing: 0.02em; }
+.merch-strip:hover { background: linear-gradient(90deg, rgba(56, 232, 255, 0.28), rgba(56, 232, 255, 0.12)); }
