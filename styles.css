@@ -1171,3 +1171,19 @@ a {
     gap: 26px;
   }
 }
+
+/* === Mobile tap targets (44px) and small-label legibility, 2026-12-28 === */
+@media (max-width: 768px) {
+  .nav-cta, .nav-link, .brand-mark, .sister-pill, .merch-shop-btn, a.merch-shop-link, .filter-btn, .swatch-btn {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  .filter-btn, .swatch-btn, .nav-link { justify-content: center; }
+  .footer-links { gap: 0; }
+  .footer-links a { display: flex; align-items: center; min-height: 44px; }
+  .footer-legal a, .podcast-strip a, .feed-badge a { display: inline-flex; align-items: center; min-height: 44px; }
+  h3 > a { display: flex; align-items: center; min-height: 44px; }
+  audio { height: 44px; min-height: 44px; }
+  .angle-pill, .merch-cat, .squad-role, .brand-sub, .hero-tagline, .lane-pill-kicker, .show-badge, .podcast-strip-label, .divider-badge { font-size: 0.6875rem; }
+}
