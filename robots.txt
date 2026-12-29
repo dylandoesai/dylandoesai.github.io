@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dylandoesai.github.io/sitemap.xml
+Sitemap: https://dylandoesai.github.io/fraud-code/sitemap.xml
+Sitemap: https://dylandoesai.github.io/the-ark/sitemap.xml
+Sitemap: https://dylandoesai.github.io/below-the-trench/sitemap.xml
+Sitemap: https://dylandoesai.github.io/broblasters/sitemap.xml
