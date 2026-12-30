@@ -128,6 +128,7 @@
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="assets/preview-player.css" />
 </head>
 <body>
 
@@ -254,6 +255,29 @@
           </a>
         </div>
 
+<!-- PREVIEW START -->
+        <article class="pv" id="listen">
+            <div class="pv-top">
+              <img class="pv-art" src="https://dylandoesai.github.io/fraud-code/assets/ep01-cover.webp" alt="FRAUD CODE: The Usage Limit cover art" width="700" height="700" />
+              <div>
+                <p class="pv-kicker">Season 1, Episode 1</p>
+                <h3>FRAUD CODE: The Usage Limit</h3>
+                <p class="pv-hook">2:14 in the morning. Dylan is fifteen seconds from the truth when his own AI assistant offers to tidy up.</p>
+              </div>
+            </div>
+            <div class="pv-ui" hidden>
+              <button class="pv-btn" type="button" aria-label="Play FRAUD CODE: The Usage Limit"><svg class="pv-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><svg class="pv-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.5h4.5v15H6zM13.5 4.5H18v15h-4.5z"/></svg></button>
+              <div>
+                <input class="pv-bar" type="range" min="0" max="61.18" step="0.1" value="0" aria-label="Position in the preview" />
+                <div class="pv-time"><span class="pv-now">0:00</span><span class="pv-len">1:01</span></div>
+              </div>
+            </div>
+            <audio controls preload="metadata" src="https://dylandoesai.github.io/fraud-code/assets/fraud_code_s1e1_preview.mp3" aria-label="FRAUD CODE: The Usage Limit, 60-second preview"></audio>
+            <p class="pv-status"><strong>60-Second Preview — AI-Generated Cast Voices.</strong> The full episode is free on <a href="https://open.spotify.com/show/1O31IZ7YbfhixxtccBn8Xn" target="_blank" rel="noopener">Spotify</a> and <a href="https://podcasts.apple.com/us/podcast/fraud-code/id6852894358" target="_blank" rel="noopener">Apple Podcasts</a>.</p>
+            <div class="pv-cta"><a class="pv-buy" href="https://www.amazon.com/dp/B0HXY1Q7RX" target="_blank" rel="noopener">Read it on Kindle, $4.99</a><a class="pv-shop" href="https://sparksagas.printful.me" target="_blank" rel="noopener">Shop the merch</a></div>
+          </article>
+        <p class="pv-more" style="margin:-8px 0 26px"><a href="audio-dramas/#previews">Play three more previews: Season 2, Below the Trench and The Ark &rarr;</a></p>
+<!-- PREVIEW END -->
         <div class="shows-grid-3">
           <!-- FRAUD CODE -->
           <article class="show-card">
@@ -303,7 +327,7 @@
               </p>
               <div class="next-up ">
                 <span class="next-up-label">Coming soon</span>
-                <a href="audio-dramas/#the-ark">Season 1 audio drama, coming next &rarr;</a>
+                <a href="audio-dramas/#the-ark">Season 1 — First 3 of 6 Episodes Mastered &rarr;</a>
                 <a href="https://dylandoesai.github.io/the-ark/#book-2">Book 2: The Bounty on the Builder &rarr;</a>
               </div>
               <div class="show-actions">
@@ -326,7 +350,7 @@
               </p>
               <div class="next-up ">
                 <span class="next-up-label">Coming soon</span>
-                <a href="audio-dramas/#below-the-trench">Season 1: 6 Episodes Mastered — Coming Soon &rarr;</a>
+                <a href="audio-dramas/#below-the-trench">Season 1 — All 6 Episodes Mastered (107 min), Coming to Feeds Soon &rarr;</a>
                 <a href="https://dylandoesai.github.io/below-the-trench/#book-2">Book 2: Signal Thirteen &rarr;</a>
               </div>
               <div class="show-actions">
@@ -533,5 +557,6 @@
     </div>
   </footer>
 
+  <script src="assets/preview-player.js"></script>
 </body>
 </html>

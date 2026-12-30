@@ -1,0 +1,50 @@
+/* 60-second preview player. Shared by the hub, FRAUD CODE, Below the Trench and The Ark. Needs preview-player.js. */
+.pv-section { scroll-margin-top: 86px; padding: 44px 0; }
+.pv-section h2 { margin: 0 0 6px; font-size: clamp(1.45rem, 2.8vw, 2.1rem); font-weight: 800; line-height: 1.2; letter-spacing: -0.02em; color: #f3f7fb; }
+.pv-section .pv-lead { margin: 0 0 20px; max-width: 680px; color: #b6c4d4; }
+.pv-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.pv { --pv: #38e8ff; box-sizing: border-box; min-width: 0; display: flex; flex-direction: column; gap: 16px; padding: 22px; border-radius: 22px; text-align: left; color: #f3f7fb; background: linear-gradient(180deg, #0c121c, #05080d); border: 1px solid rgba(56, 232, 255, 0.3); box-shadow: 0 18px 44px rgba(0, 0, 0, 0.5); }
+.pv *, .pv *::before { box-sizing: border-box; }
+.pv-wide { max-width: 920px; margin: 0 auto; }
+#adult-sagas .pv { max-width: none; margin-bottom: 26px; }
+.pv-top { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 18px; align-items: center; }
+.pv-art { display: block; width: 132px; height: 132px; object-fit: cover; border-radius: 14px; }
+.pv-kicker { margin: 0 0 6px; font-size: 0.8rem; font-weight: 700; line-height: 1.4; color: #7af2ff; }
+.pv h3 { margin: 0 0 6px; font-size: 1.24rem; font-weight: 800; line-height: 1.25; color: #fff; letter-spacing: -0.01em; }
+.pv-hook { margin: 0; font-size: 0.95rem; line-height: 1.5; color: #b6c4d4; }
+.pv-ui { display: grid; grid-template-columns: 68px minmax(0, 1fr); gap: 16px; align-items: center; }
+.pv-ui[hidden] { display: none; }
+.pv-btn { width: 68px; height: 68px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; cursor: pointer; color: #031018; background: var(--pv); box-shadow: 0 0 26px rgba(56, 232, 255, 0.34); -webkit-tap-highlight-color: transparent; }
+.pv-btn:hover { background: #7af2ff; }
+.pv-btn svg { width: 30px; height: 30px; fill: currentColor; }
+.pv-btn .pv-pause, .pv-on .pv-btn .pv-play { display: none; }
+.pv-on .pv-btn .pv-pause { display: block; }
+.pv-bar { -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 44px; margin: 0; background: transparent; cursor: pointer; touch-action: pan-y; }
+.pv-bar::-webkit-slider-runnable-track { height: 8px; border-radius: 8px; background: linear-gradient(90deg, var(--pv) var(--p, 0%), rgba(148, 163, 184, 0.3) var(--p, 0%)); }
+.pv-bar::-webkit-slider-thumb { -webkit-appearance: none; width: 20px; height: 20px; margin-top: -6px; border-radius: 50%; background: #fff; border: 0; }
+.pv-bar::-moz-range-track { height: 8px; border-radius: 8px; background: rgba(148, 163, 184, 0.3); }
+.pv-bar::-moz-range-progress { height: 8px; border-radius: 8px; background: var(--pv); }
+.pv-bar::-moz-range-thumb { width: 20px; height: 20px; border-radius: 50%; background: #fff; border: 0; }
+.pv-time { display: flex; justify-content: space-between; margin-top: -8px; font-size: 0.84rem; font-weight: 600; color: #b6c4d4; font-variant-numeric: tabular-nums; }
+.pv-btn:focus-visible, .pv-bar:focus-visible, .pv a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.pv audio { display: block; width: 100%; height: 48px; }
+.pv audio:not([controls]) { display: none; }
+.pv-status { margin: 0; font-size: 0.88rem; line-height: 1.5; color: #b6c4d4; }
+.pv-status a, .pv-more a { color: #7af2ff; font-weight: 700; text-decoration: underline; }
+.pv-cta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: auto; }
+.pv-cta a { display: flex; align-items: center; justify-content: center; min-height: 50px; padding: 10px 14px; border-radius: 14px; font-size: 0.94rem; font-weight: 800; line-height: 1.25; text-align: center; text-decoration: none; }
+.pv-buy { background: #f6c462; color: #1a1204; }
+.pv-buy:hover { background: #fde09b; }
+.pv-shop { color: #f3f7fb; border: 1px solid rgba(148, 163, 184, 0.5); }
+.pv-shop:hover { border-color: #7af2ff; color: #7af2ff; }
+.pv-more { margin: 18px 0 0; text-align: center; }
+.pv-more a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 860px) { .pv-grid { grid-template-columns: 1fr; } }
+@media (max-width: 480px) {
+  .pv-section { padding: 32px 0; }
+  .pv { padding: 16px; gap: 14px; }
+  .pv-top { grid-template-columns: 92px minmax(0, 1fr); gap: 14px; }
+  .pv-art { width: 92px; height: 92px; }
+  .pv h3 { font-size: 1.1rem; }
+  .pv-cta { grid-template-columns: 1fr; }
+}
