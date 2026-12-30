@@ -31,6 +31,8 @@ section[id], .show-card[id], .dh-group[id], h3[id] { scroll-margin-top: 86px; }
 .lane-header + .dh-group .dh-h3 { margin-top: 0; }
 .dh-more { margin-top: 24px; }
 .dh-wide .show-card { display: grid; grid-template-columns: 280px minmax(0, 1fr); align-items: center; }
+.cover-letter { aspect-ratio: 17 / 22; }
+.dh-body .show-badge { white-space: normal; }
 .dh-note { margin: 0 0 16px; font-size: 0.92rem; color: var(--text-soft); }
 .dh-eps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
 .dh-ep { display: grid; grid-template-columns: 116px minmax(0, 1fr); gap: 16px; align-items: start; padding: 16px; border-radius: var(--radius-md); background: rgba(148, 163, 184, 0.07); border: 1px solid var(--hairline); }
