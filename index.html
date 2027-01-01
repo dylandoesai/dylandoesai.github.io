@@ -164,7 +164,7 @@
   <main id="top">
 
     <!-- HERO -->
-    <section class="hero" aria-label="Dylan Does AI Studio">
+    <section class="hero hero-sell" aria-label="Dylan Does AI Studio">
       <div class="container hero-inner">
         <div class="hero-stage">
           <div class="circuit-wing" aria-hidden="true">
@@ -194,15 +194,28 @@
           </div>
         </div>
 
-        <p class="hero-tagline">AUDIO DRAMAS &bull; BOOKS &bull; AUDIOBOOKS &bull; MERCH</p>
-        <h1 class="hero-headline">Choose Your Entertainment Lane</h1>
-        <p class="hero-lead">
-          Every Dylan Does AI series lives in its own dedicated world—clearly separated for adult sci-fi listeners, kids ages 4–8, and faith-focused families.
-        </p>
+        <h1 class="hero-headline">Press Play, Then Pick Your Lane</h1>
 
-        <div class="hero-cta">
-          <a class="btn-hub" href="#listen">&#9654;&#xFE0E; Listen free</a>
-          <a class="btn-hub btn-hub-gold" href="audiobooks/">Buy direct, from $4.99</a>
+        <!-- One free listen and one direct buy (2027-01-01, #439) -->
+        <div class="pv hero-pv" id="hear" data-name="FRAUD CODE audiobook sample">
+          <div class="hero-pv-top">
+            <img src="audiobooks/covers/fraud-code.jpg" alt="FRAUD CODE audiobook cover" width="600" height="600" />
+            <div>
+              <p class="pv-kicker">Audiobook &bull; Adults, strong language</p>
+              <h2 class="hero-pv-title">FRAUD CODE</h2>
+              <p class="hero-pv-hook">His AI agent was supposed to buy him his freedom. It is always almost done.</p>
+            </div>
+          </div>
+          <div class="pv-ui" hidden>
+            <button class="pv-btn" type="button" aria-label="Play FRAUD CODE audiobook sample"><svg class="pv-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><svg class="pv-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.5h4.5v15H6zM13.5 4.5H18v15h-4.5z"/></svg></button>
+            <div>
+              <input class="pv-bar" type="range" min="0" max="55.5" step="0.1" value="0" aria-label="Position in the free audiobook sample" />
+              <div class="pv-time"><span class="pv-now">0:00</span><span>Free 1-minute sample</span><span class="pv-len">0:55</span></div>
+            </div>
+          </div>
+          <audio controls preload="metadata" src="audiobooks/samples/fraud-code-60s.mp3" aria-label="FRAUD CODE audiobook, free 1-minute sample"></audio>
+          <a class="btn-hub btn-hub-gold hero-pv-buy" href="https://dylandoesaillc.gumroad.com/l/yzgcwe" target="_blank" rel="noopener">Buy the audiobook, $12.99</a>
+          <p class="hero-pv-fine">2 hr 35 min, unabridged download. AI voice: an authorized clone of the author&rsquo;s own voice.</p>
         </div>
 
         <!-- 3-Lane Quick-Jump Bar -->
@@ -477,6 +490,16 @@
             </div>
           </article>
         </div>
+        <aside class="lane-bundle lane-bundle-kids" aria-label="Kids Fun Bundle">
+          <div class="lane-bundle-covers" aria-hidden="true"><img src="audiobooks/covers/kids-collection.jpg" alt="" width="600" height="600" loading="lazy" /><img src="printables/covers/bro-blasters.jpg" alt="" width="720" height="932" loading="lazy" /><img src="printables/covers/sparkle-pop-cuties.jpg" alt="" width="720" height="932" loading="lazy" /></div>
+          <div class="lane-bundle-copy">
+            <span class="lane-bundle-badge">Bundle &bull; Save $4.98</span>
+            <h3>Kids Fun Bundle</h3>
+            <p>The 5-story audiobook (21 minutes) and both 60-page printable puzzle books. Stories for ages 4&ndash;8, puzzles for ages 5&ndash;10.</p>
+            <p class="lane-bundle-fine">A download, nothing is mailed. AI voice: an authorized clone of the author&rsquo;s own voice. AI tools also made the stories, puzzles and art.</p>
+          </div>
+          <a class="btn-hub btn-hub-pink" href="https://dylandoesaillc.gumroad.com/l/kids-fun-bundle" target="_blank" rel="noopener">Buy the bundle, $9.99</a>
+        </aside>
       </div>
     </section>
 
@@ -524,7 +547,7 @@
             </div>
             <div class="next-up next-up-gold">
               <span class="next-up-label">Coming soon</span>
-              <a href="books/#queen-esther">Books 7 and 8: Queen Esther and The Good Samaritan &rarr;</a>
+              <a href="books/#queen-esther">Books 7, 8 and 9: Queen Esther, The Good Samaritan and Joshua &rarr;</a>
               <a href="books/#a-biblical-story-coloring-book">Coloring and activity books &rarr;</a>
             </div>
             <div class="faith-cta-row">
@@ -533,6 +556,16 @@
             </div>
           </div>
         </article>
+        <aside class="lane-bundle lane-bundle-faith" aria-label="A Biblical Story Family Bundle">
+          <div class="lane-bundle-covers" aria-hidden="true"><img src="audiobooks/covers/a-biblical-story.jpg" alt="" width="600" height="600" loading="lazy" /><img src="printables/covers/a-biblical-story.jpg" alt="" width="720" height="932" loading="lazy" /></div>
+          <div class="lane-bundle-copy">
+            <span class="lane-bundle-badge">Bundle &bull; Save $2.99</span>
+            <h3>A Biblical Story Family Bundle</h3>
+            <p>The 6-story audiobook (30 minutes) and the 60-page printable Bible puzzle book. Stories for ages 4&ndash;8, puzzles for ages 6&ndash;10.</p>
+            <p class="lane-bundle-fine">A download, nothing is mailed. AI voice: an authorized clone of the author&rsquo;s own voice. AI tools also made the stories, puzzles and art.</p>
+          </div>
+          <a class="btn-hub btn-hub-gold" href="https://dylandoesaillc.gumroad.com/l/bible-family-bundle" target="_blank" rel="noopener">Buy the bundle, $8.99</a>
+        </aside>
       </div>
     </section>
 

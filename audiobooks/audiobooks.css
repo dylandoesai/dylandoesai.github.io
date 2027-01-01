@@ -66,3 +66,10 @@ section[id], .ab-card { scroll-margin-top: 150px; }
   .ab-cat span { font-size: 0.76rem; }
   .ab-buy, .ab-notify-btns { flex-direction: column; align-items: stretch; gap: 10px; }
 }
+/* Family bundles, 2027-01-01 (#439). Also used on the printables page. */
+#family-bundles h2 { margin: 0 0 18px; }
+.ab-family + .ab-family { margin-top: 22px; }
+.ab-family .ab-bundle-covers { display: flex; align-items: center; }
+.ab-family .ab-bundle-covers img { flex: 1 1 0; min-width: 0; height: auto; }
+.ab-family.ab-gold { --ac: var(--faith-gold); border-color: rgba(246, 196, 98, 0.4); }
+.ab-family.ab-pink { --ac: var(--kids-accent); border-color: rgba(244, 114, 182, 0.4); }

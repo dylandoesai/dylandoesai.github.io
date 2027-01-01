@@ -1223,3 +1223,55 @@ a {
 @media (max-width: 960px) { .site-header .nav-links { display: none; } }
 .hero-cta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; width: 100%; max-width: 520px; margin: 4px auto 22px; }
 .hero-cta .btn-hub { min-height: 50px; font-size: 1rem; }
+
+/* === Front page: one free listen, one direct buy, then the lanes, 2027-01-01 (#439) === */
+.hero-sell { padding: 26px 0 48px; }
+.hero-sell .hero-stage { margin-bottom: 8px; }
+.hero-sell .hero-logo-frame { width: 176px; }
+.hero-sell .circuit-wing { height: 110px; }
+.hero-sell .hero-headline { margin-bottom: 16px; font-size: clamp(1.35rem, 3.2vw, 2.3rem); }
+.hero-sell .hero-pv { width: 100%; max-width: 920px; margin: 0 auto 16px; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 12px 24px; align-items: center; padding: 16px 20px; }
+.hero-sell .hero-pv-top { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 16px; align-items: center; grid-row: span 2; }
+.hero-sell .hero-pv-top img { display: block; width: 112px; height: 112px; object-fit: cover; border-radius: 12px; }
+.hero-sell .hero-pv .pv-kicker { margin-bottom: 3px; }
+.hero-sell .hero-pv-title { margin: 0 0 4px; font-size: 1.3rem; font-weight: 800; line-height: 1.15; color: #fff; }
+.hero-sell .hero-pv-hook { margin: 0; font-size: 0.94rem; line-height: 1.4; color: #b6c4d4; }
+.hero-sell .hero-pv .pv-ui { grid-template-columns: 56px minmax(0, 1fr); gap: 14px; }
+.hero-sell .hero-pv .pv-btn { width: 56px; height: 56px; }
+.hero-sell .hero-pv .pv-btn svg { width: 26px; height: 26px; }
+.hero-sell .hero-pv-buy { min-height: 50px; font-size: 1rem; }
+.hero-sell .hero-pv-fine { grid-column: 1 / -1; margin: 0; font-size: 0.8rem; line-height: 1.4; text-align: center; color: #b6c4d4; }
+.lane-bundle { --lb: var(--kids-accent); display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 24px; align-items: center; margin-top: 26px; padding: 20px 24px; border-radius: 20px; background: linear-gradient(180deg, #0c121c, #06090f); border: 1px solid var(--lb); }
+.lane-bundle-faith { --lb: var(--faith-gold); }
+.lane-bundle-covers { display: flex; gap: 8px; align-items: center; }
+.lane-bundle-covers img { display: block; width: auto; height: 104px; border-radius: 8px; }
+.lane-bundle-badge { font-size: 0.75rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--lb); }
+.lane-bundle h3 { margin: 4px 0 6px; font-size: 1.2rem; font-weight: 800; line-height: 1.25; color: #fff; }
+.lane-bundle p { margin: 0; font-size: 0.94rem; line-height: 1.5; color: #c9d4e0; }
+.lane-bundle .lane-bundle-fine { margin-top: 6px; font-size: 0.8rem; color: #b6c4d4; }
+.lane-bundle .btn-hub { min-height: 50px; white-space: nowrap; }
+@media (max-width: 860px) {
+  .hero-sell .hero-pv { grid-template-columns: 1fr; }
+  .hero-sell .hero-pv-top { grid-row: auto; }
+  .lane-bundle { grid-template-columns: 1fr; gap: 14px; padding: 18px; }
+  .lane-bundle .btn-hub { width: 100%; }
+}
+@media (max-width: 480px) {
+  .hero-sell { padding: 8px 0 34px; }
+  .hero-sell .hero-stage { margin-bottom: 2px; }
+  .hero-sell .hero-logo-frame { width: 92px; }
+  .hero-sell .hero-headline { margin-bottom: 10px; font-size: 1.3rem; }
+  .hero-sell .hero-pv { gap: 8px; margin-bottom: 12px; padding: 12px 14px; border-radius: 18px; }
+  .hero-sell .hero-pv-top { grid-template-columns: 76px minmax(0, 1fr); gap: 12px; }
+  .hero-sell .hero-pv-top img { width: 76px; height: 76px; }
+  .hero-sell .hero-pv .pv-kicker { font-size: 0.75rem; }
+  .hero-sell .hero-pv-title { font-size: 1.12rem; }
+  .hero-sell .hero-pv-hook { font-size: 0.84rem; line-height: 1.35; }
+  .hero-sell .hero-pv .pv-ui { grid-template-columns: 50px minmax(0, 1fr); gap: 12px; }
+  .hero-sell .hero-pv .pv-btn { width: 50px; height: 50px; }
+  .hero-sell .hero-pv .pv-bar { height: 36px; }
+  .hero-sell .hero-pv-buy { min-height: 46px; }
+  .hero-sell .hero-pv-fine { font-size: 0.75rem; }
+  .hero-sell .lane-router { gap: 8px; }
+  .hero-sell .lane-pill { padding: 9px 14px; gap: 2px; }
+}

@@ -9,6 +9,8 @@ window.AUDIOBOOK_STORE = {
   "payhip-bundle":          "https://dylandoesaillc.gumroad.com/l/rkvxie",   // $19.99 Complete 3-Audiobook Collection
   "payhip-below-the-trench": "https://dylandoesaillc.gumroad.com/l/ettec",   // $12.99 Below the Trench: Book 1
   "payhip-the-ark":          "https://dylandoesaillc.gumroad.com/l/mxhzar",   // $12.99 The Ark: Book 1
+  "bundle-faith":            "https://dylandoesaillc.gumroad.com/l/bible-family-bundle",   // $8.99  A Biblical Story audiobook + puzzle PDF
+  "bundle-kids":             "https://dylandoesaillc.gumroad.com/l/kids-fun-bundle",   // $9.99  Kids audio collection + two puzzle PDFs
 
   // Optional store badges. Each stays hidden until its link is filled in.
   "google-play-biblical":   "",
