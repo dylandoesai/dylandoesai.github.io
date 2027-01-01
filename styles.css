@@ -1221,3 +1221,5 @@ a {
 .discover-row + .audiobooks-strip { margin-top: 10px; }
 @media (max-width: 1080px) { .site-header .nav-links { gap: 0; } .site-header .nav-link { padding: 8px; font-size: 0.8rem; } }
 @media (max-width: 960px) { .site-header .nav-links { display: none; } }
+.hero-cta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; width: 100%; max-width: 520px; margin: 4px auto 22px; }
+.hero-cta .btn-hub { min-height: 50px; font-size: 1rem; }

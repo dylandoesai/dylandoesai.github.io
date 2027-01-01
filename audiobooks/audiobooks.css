@@ -1,6 +1,6 @@
 /* Audiobook store page. Loads after ../styles.css and uses its colors. */
 [hidden] { display: none !important; }
-section[id], .ab-card { scroll-margin-top: 86px; }
+section[id], .ab-card { scroll-margin-top: 150px; }
 .ab-hero { padding: 56px 0 8px; background: radial-gradient(ellipse 60% 90% at 50% 0%, rgba(56, 232, 255, 0.12), transparent 70%); text-align: center; }
 .ab-hero h1 { margin: 0 auto 12px; max-width: 760px; font-size: clamp(1.85rem, 4.6vw, 3rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; text-wrap: balance; }
 .ab-hero p { margin: 0 auto 12px; max-width: 620px; color: var(--text-soft); }
@@ -42,6 +42,18 @@ section[id], .ab-card { scroll-margin-top: 86px; }
 .ab-notify p { margin: 0 0 20px; color: var(--text-soft); }
 .ab-notify-btns { display: flex; gap: 12px; }
 .ab-btn-line, .ab-btn-line:hover { background: rgba(56, 232, 255, 0.08); color: var(--cyan-bright); border: 1px solid var(--cyan-border); box-shadow: none; }
+.ab-pv { gap: 10px; padding: 14px 16px; border-radius: 14px; border-color: rgba(56, 232, 255, 0.22); background: rgba(148, 163, 184, 0.08); box-shadow: none; }
+.ab-pv .ab-player-label { margin-bottom: 0; }
+.ab-pv .pv-ui { grid-template-columns: 56px minmax(0, 1fr); }
+.ab-pv .pv-btn { width: 56px; height: 56px; }
+.ab-more { display: inline-flex; align-items: center; min-height: 44px; color: var(--cyan-bright); font-weight: 700; text-decoration: underline; }
+.ab-cats { position: sticky; top: var(--ab-head, 73px); z-index: 20; margin-top: 18px; padding: 10px 0; background: rgba(3, 6, 11, 0.94); border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); }
+.ab-cats-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.ab-cat { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0 10px; min-height: 48px; padding: 4px 12px; border-radius: 12px; border: 1px solid var(--cyan-border); background: rgba(56, 232, 255, 0.07); font-size: 0.92rem; line-height: 1.25; text-align: center; color: var(--text); }
+.ab-cat span { color: var(--cyan-bright); font-size: 0.84rem; font-weight: 600; }
+.ab-cat-gold { border-color: rgba(246, 196, 98, 0.34); background: rgba(246, 196, 98, 0.08); }
+.ab-cat-gold span { color: var(--faith-gold-bright); }
+.ab-cat:hover { border-color: #fff; }
 @media (max-width: 860px) {
   .ab-card, .ab-bundle { grid-template-columns: 1fr; gap: 20px; padding: 18px; }
   .ab-cover { max-width: 380px; width: 100%; margin: 0 auto; }
@@ -49,5 +61,8 @@ section[id], .ab-card { scroll-margin-top: 86px; }
 @media (max-width: 480px) {
   .ab-hero { padding-top: 34px; }
   .ab-section { padding: 28px 0; }
+  .ab-cats-row { gap: 6px; }
+  .ab-cat { padding: 4px 6px; font-size: 0.82rem; }
+  .ab-cat span { font-size: 0.76rem; }
   .ab-buy, .ab-notify-btns { flex-direction: column; align-items: stretch; gap: 10px; }
 }

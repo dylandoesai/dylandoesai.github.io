@@ -5,7 +5,7 @@
   document.querySelectorAll(".pv").forEach(function (card) {
     var audio = card.querySelector("audio"), ui = card.querySelector(".pv-ui"), btn = card.querySelector(".pv-btn"),
         bar = card.querySelector(".pv-bar"), now = card.querySelector(".pv-now"), len = card.querySelector(".pv-len"),
-        name = card.querySelector("h3").textContent.trim(), dragging = false;
+        name = card.getAttribute("data-name") || card.querySelector("h3").textContent.trim(), dragging = false;
 
     function total() { return isFinite(audio.duration) && audio.duration > 0 ? audio.duration : Number(bar.max); }
     function draw(t) {
