@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dylan Does AI: Audio Dramas, Books, Kids Shows &amp; Merch</title>
-  <meta name="description" content="The home of Dylan Does AI: the free sci-fi audio drama FRAUD CODE, thriller novels, kids picture books for ages 4–8, Bible stories and official merch." />
+  <title>Dylan Does AI: Sci-Fi Audiobooks, Kids Books &amp; Audio Drama</title>
+  <meta name="description" content="Sci-fi thriller audiobooks with free samples, the free audio drama FRAUD CODE, kids picture books, printable puzzles, Bible stories and official merch." />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Dylan Does AI: Audio Dramas, Books, Kids Shows &amp; Merch" />
-  <meta property="og:description" content="The home of Dylan Does AI: the free sci-fi audio drama FRAUD CODE, thriller novels, kids picture books for ages 4–8, Bible stories and official merch." />
+  <meta property="og:title" content="Dylan Does AI: Sci-Fi Audiobooks, Kids Books &amp; Audio Drama" />
+  <meta property="og:description" content="Sci-fi thriller audiobooks with free samples, the free audio drama FRAUD CODE, kids picture books, printable puzzles, Bible stories and official merch." />
   <meta property="og:image" content="https://dylandoesai.github.io/assets/og-banner.jpg" />
   <meta property="og:url" content="https://dylandoesai.github.io/" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Dylan Does AI: Audio Dramas, Books, Kids Shows &amp; Merch" />
-  <meta name="twitter:description" content="The home of Dylan Does AI: the free sci-fi audio drama FRAUD CODE, thriller novels, kids picture books for ages 4–8, Bible stories and official merch." />
+  <meta name="twitter:title" content="Dylan Does AI: Sci-Fi Audiobooks, Kids Books &amp; Audio Drama" />
+  <meta name="twitter:description" content="Sci-fi thriller audiobooks with free samples, the free audio drama FRAUD CODE, kids picture books, printable puzzles, Bible stories and official merch." />
   <meta name="twitter:image" content="https://dylandoesai.github.io/assets/og-banner.jpg" />
   <meta name="theme-color" content="#000000" />
   <meta property="og:site_name" content="Dylan Does AI" />
@@ -49,6 +49,14 @@
       "inLanguage": "en-US",
       "publisher": {
         "@id": "https://dylandoesai.github.io/#org"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://dylandoesai.github.io/search/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
       }
     },
     {
@@ -255,6 +263,10 @@
         <a class="audiobooks-strip" href="audiobooks/"><strong>Audiobooks</strong><span>Six free samples, all ready to buy</span><span aria-hidden="true">&rarr;</span></a>
         <a class="audiobooks-strip" href="printables/"><strong>Printable Puzzles</strong><span>15 free to print, books from $4.99</span><span aria-hidden="true">&rarr;</span></a>
         <a class="merch-strip" href="https://dylandoesai.printful.me" target="_blank" rel="noopener"><strong>Dylan Does AI Official Merch</strong><span>Shop the studio collection</span><span aria-hidden="true">&rarr;</span></a>
+        <form class="site-search" action="search/" method="get" role="search">
+          <label for="site-q">Search books, audiobooks and puzzles</label>
+          <span><input id="site-q" name="q" type="search" required autocomplete="off" placeholder="Try &ldquo;maze&rdquo; or &ldquo;Fraud Code&rdquo;" /><button type="submit">Search</button></span>
+        </form>
       </div>
     </section>
 
