@@ -1243,6 +1243,7 @@ a {
 .hero-sell .hero-pv-fine { grid-column: 1 / -1; margin: 0; font-size: 0.8rem; line-height: 1.4; text-align: center; color: #b6c4d4; }
 .lane-bundle { --lb: var(--kids-accent); display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 24px; align-items: center; margin-top: 26px; padding: 20px 24px; border-radius: 20px; background: linear-gradient(180deg, #0c121c, #06090f); border: 1px solid var(--lb); }
 .lane-bundle-faith { --lb: var(--faith-gold); }
+.lane-bundle-sagas { --lb: var(--cyan-bright); }
 .lane-bundle-covers { display: flex; gap: 8px; align-items: center; }
 .lane-bundle-covers img { display: block; width: auto; height: 104px; border-radius: 8px; }
 .lane-bundle-badge { font-size: 0.75rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--lb); }
