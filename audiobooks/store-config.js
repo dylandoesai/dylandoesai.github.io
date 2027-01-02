@@ -6,6 +6,7 @@ window.AUDIOBOOK_STORE = {
   "payhip-kids":            "https://dylandoesaillc.gumroad.com/l/yqqdag",   // $4.99  Bro Blasters x Sparkle Pop Cuties: 5-Book Collection
   "payhip-fraud-code":      "https://dylandoesaillc.gumroad.com/l/yzgcwe",   // $12.99 FRAUD CODE: Book 1
   "payhip-fraud-code-2":    "https://dylandoesaillc.gumroad.com/l/udpnbm",   // $12.99 FRAUD CODE: Book 2, Open Weight
+  "payhip-below-the-trench-2": "https://dylandoesaillc.gumroad.com/l/dphbs",   // $12.99 Below the Trench: Signal Thirteen (Book 2)
   "payhip-bundle":          "https://dylandoesaillc.gumroad.com/l/rkvxie",   // $19.99 Complete 3-Audiobook Collection
   "payhip-below-the-trench": "https://dylandoesaillc.gumroad.com/l/ettec",   // $12.99 Below the Trench: Book 1
   "payhip-the-ark":          "https://dylandoesaillc.gumroad.com/l/mxhzar",   // $12.99 The Ark: Book 1
